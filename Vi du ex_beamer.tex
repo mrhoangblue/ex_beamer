@@ -1,0 +1,266 @@
+\documentclass{beamer}
+\usetheme{Warsaw}
+\setbeamercolor{structure}{fg=cyan!90!black}
+\usefonttheme{serif}
+\usepackage[pause]{ex_beamer}
+%%,dethi,color,choice,loigiai,pause
+\def\colorEX{\color{black}}
+\usepackage{framed,tikz,tkz-euclide,tkz-tab,tkz-linknodes,pgfplots,currfile}
+\usepackage{amsmath,amssymb}
+%\renewtheorem{exb}{Bài}
+\title[Gói ex\_beamer]{\bf THỬ NGHIỆM GÓI EX-BEAMER 3.0 %\LaTeX
+}
+\author[Dương Phước Sang]{%
+	Dương Phước Sang, email: dpsang@gmail.com}
+\institute{\textsc{(Nguồn: nhóm Toán và \LaTeX)}
+}
+\date{}
+\setbeamersize{text margin left=7pt,text margin right=7pt}
+\TFOPTN{kindTF=t,kindSA=oly}
+\begin{document}
+	\begin{frame}
+	\titlepage
+\end{frame}
+\Opensolutionfile{ans}[ans/ansbeamer]
+
+\begin{frame}
+	\begin{itemize}%[<+->]
+		\item Đồng bộ gần như hoàn toàn các chức năng của gói ex-test.
+		\item Dùng được các lệnh: $\backslash$choice, $\backslash$choiceTF và $\backslash$shortans với đầy đủ các tuỳ chọn và cách hiển thị kết quả của lệnh.
+		\item Chép câu hỏi dùng gói ex-test sang là có thể biên dịch được.
+		\item[] (\textit{trừ khi câu hỏi quá dài có thể cần ngắt frame thủ công}).
+	\end{itemize}
+\end{frame}
+
+\begin{frame}
+	\begin{itemize}%[<+->]
+		\item Hãy thay thế lần lượt các tuỳ chọn của gói \{ex\_beamer\} và biên dịch để biết tác dụng của từng tuỳ chọn.
+		\begin{itemize}
+			\item Tuỳ chọn [dethi]\{ex\_beamer\}
+			\item Tuỳ chọn [color]\{ex\_beamer\}
+			\item Tuỳ chọn [choice]\{ex\_beamer\}
+			\item Tuỳ chọn [loigiai]\{ex\_beamer\}
+			\item Tuỳ chọn [pause]\{ex\_beamer\}
+		\end{itemize}
+	\end{itemize}
+\end{frame}
+
+%%================================
+
+\begin{ex}[Sở GD và ĐT Quảng Ninh, 2017]%[TT139-42]%[2H2T1]
+\immini{
+Tính diện tích vải cần có để may một cái mũ có hình dạng và kích thước (cùng đơn vị đo) \\ được cho bởi hình vẽ bên (không kể riềm và mép).
+\choice[2]
+{\True $350\pi$}
+{$400\pi$}
+{$450\pi$}
+{$500\pi$}
+}
+{\vspace{-0.55cm}
+\begin{tikzpicture}[scale=0.6,thick]
+\draw[black] (0,0)--++(75:4)--++(-75:4);
+\draw[black] (2.05,0)arc(0:-180:1.03 and 0.4);
+\draw[dashed] (2.05,0)arc(0:180:1.03 and 0.4)(0.04,0)--node[midway,below]{\normalsize{10}}(2.05,0);
+\draw[<->] (-0.2,0)--node[midway,left]{\normalsize{30}}++(75:4);
+\draw[black] (1.85,0.9)arc(75:-255:3.06 and 1);
+\draw[dashed] (1.065,0.935)arc(90:-270:3.06 and 1);
+\draw[<->] (-2,-1.3)--node[midway,below]{\normalsize{30}}(4.1,-1.3);
+\draw[<->]  (2,0)--node[midway,below]{\normalsize{10}}(4.1,0);
+\draw[dashed] (-2,-1.4)--(-2,0)(4.1,-1.4)--(4.1,0);
+\end{tikzpicture}
+}
+\loigiai{
+\begin{enumerate}
+\item 
+Phần diện tích bị giới hạn bởi hai đường tròn có đường kính $30$ và $10$: $S_{1}=S_{30}-S_{10}=\pi.15^{2}-\pi.5^{2}=200\pi$.\pause
+\item 
+Phần diện tích xung quanh của hình nón: $S_{2}=\pi.5.30=150\pi$.\pause
+\end{enumerate}
+Vậy diện tích vải cần thiết là $S=350\pi$.
+}
+\end{ex}
+
+\begin{ex}
+	Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+	\choice{\True}{}{}{}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{}{\True}{}{}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{}{}{\True}{}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{}{}{}{\True}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{}{\True}{}{}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{}{}{}{\True}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{\True}{}{}{}
+\end{ex}
+
+\begin{ex}
+Từ câu 2 đến câu 8 chỉ để thử nghiệm khả năng tạo bảng đáp án.
+\choice{\True}{}{}{}
+\end{ex}
+
+\begin{ex}%[EX-TF-2024, Lê Toàn]%[2D1B5-3]
+	Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ.
+	\begin{center}
+		\begin{tikzpicture}
+			\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5,deltacl=0.6]
+			{$x$ /0.6, $y'$ /0.6, $y$ /2.}
+			{$-\infty$,$-1$,$1$,$+\infty$}
+			\tkzTabLine{,+,$0$,-,$0$,+,}
+			\tkzTabVar{-/$-\infty$,+/$2$,-/$-3$,+/$+\infty$}
+		\end{tikzpicture}
+	\end{center}
+	\vspace{-0.3cm}
+	\choiceTF
+	{\True Phương trình $f(x)=0$ có $3$ nghiệm}
+	{Phương trình $f(x)=2$ có $1$ nghiệm}
+	{Phương trình $f(x)-4=0$ vô nghiệm}
+	{\True Phương trình $f(x)+3=0$ có $2$ nghiệm}
+\end{ex}
+
+\begin{lg*}
+	\begin{itemchoice}
+		\itemch	Ta có $f(x)=0$.
+		
+		Dựa vào bảng biến thiên, ta có phương trình $f(x)=0$ có $3$ nghiệm.
+		\itemch Ta có $f(x)=2$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5]%
+				{$x$ /0.6,$y'$ /0.6,$y$/2.5}
+				{$-\infty$,$-1$,$1$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,$0$,+,}
+				\path
+				(barycentric cs:N32=1,N33=2)coordinate(C)
+				(barycentric cs:N22=2,N23=1)node[above](B){$2$}
+				(N13)node[above](A) {$-\infty$}
+				(N42)node[below](D) {$+\infty$}
+				(barycentric cs:N12=1,N13=0.35)coordinate(E)
+				(barycentric cs:N42=1,N43=0.35)coordinate(F)
+				;
+				\draw[-stealth] (A)--(B);
+				\draw[-stealth] (B)--(C);
+				\draw[-stealth] (C)--(D);
+				\draw (E)--(F);
+				\path (A) (B) (E) (F)
+				(intersection of A--B and E--F) coordinate (M);
+				%				\fill (M) circle(1.2pt);
+				\fill (C)node[below]{$-3$};
+				\node[below] at (barycentric cs:N22=1,N23=2){$y=-3$};
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, ta có phương trình $f(x)=2$ có $1$ nghiệm.
+	\end{itemchoice}
+\end{lg*}
+
+\begin{lg*}
+	\begin{itemchoice}
+		\itemch Ta có $f(x)+4=0 \Leftrightarrow f(x)=-4$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5]%
+				{$x$ /0.6,$y'$ /0.6,$y$/2.5}
+				{$-\infty$,$-1$,$1$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,$0$,+,}
+				\path
+				(barycentric cs:N32=1,N33=2)coordinate(C)
+				(barycentric cs:N22=2,N23=1)node[above](B){$2$}
+				(N13)node[above](A) {$-\infty$}
+				(N42)node[below](D) {$+\infty$}
+				(barycentric cs:N12=1,N13=3)coordinate(E)
+				(barycentric cs:N42=1,N43=3)coordinate(F)
+				;
+				\draw[-stealth] (A)--(B);
+				\draw[-stealth] (B)--(C);
+				\draw[-stealth] (C)--(D);
+				\draw (E)--(F);
+				\path (A) (B) (E) (F)
+				(intersection of A--B and E--F) coordinate (M);
+				\fill (M) circle(1.2pt);
+				\fill (C)node[below]{$-3$} circle(1.2pt);
+				\node[below] at (barycentric cs:N22=1,N23=3){$y=-4$};
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, ta có phương trình $f(x)=-4$ có $1$ nghiệm.
+	\end{itemchoice}
+\end{lg*}
+
+\begin{lg}
+	\begin{itemchoice}
+		\itemch Ta có $f(x)+3=0 \Leftrightarrow f(x)=-3$.
+		\begin{center}
+			\begin{tikzpicture}
+				\tkzTabInit[nocadre=false,lgt=1.2,espcl=2.5]%
+				{$x$ /0.6,$y'$ /0.6,$y$/2.5}
+				{$-\infty$,$-1$,$1$,$+\infty$}
+				\tkzTabLine{,+,$0$,-,$0$,+,}
+				\path
+				(barycentric cs:N32=1,N33=2)coordinate(C)
+				(barycentric cs:N22=2,N23=1)node[above](B){$2$}
+				(N13)node[above](A) {$-\infty$}
+				(N42)node[below](D) {$+\infty$}
+				(barycentric cs:N12=1,N13=2)coordinate(E)
+				(barycentric cs:N42=1,N43=2)coordinate(F)
+				;
+				\draw[-stealth] (A)--(B);
+				\draw[-stealth] (B)--(C);
+				\draw[-stealth] (C)--(D);
+				\draw (E)--(F);
+				\path (A) (B) (E) (F)
+				(intersection of A--B and E--F) coordinate (M);
+				\fill (M) circle(1.2pt);
+				\fill (C)node[below]{$-3$} circle(1.2pt);
+				\node[below] at (barycentric cs:N22=1,N23=2){$y=-3$};
+			\end{tikzpicture}
+		\end{center}
+		Dựa vào bảng biến thiên, ta có phương trình $f(x)=-3$ có $2$ nghiệm.
+	\end{itemchoice}
+\end{lg}
+
+\begin{ex}%[2D4H2-1]
+	Giả sử $\displaystyle\int_0^1f(x)\mathrm{\,d}x=3$ và $\displaystyle\int_0^5f(z)\text{d}z=9$. Hãy tính tổng:\\ $I=\displaystyle\int_1^3f(t)\mathrm{\,d}t+\displaystyle\int_3^5f(t)\mathrm{\,d}t$.
+	\shortans{6}
+	\loigiai{
+		Ta có $\displaystyle\int_0^1f(x)\mathrm{\,d}x=3\Leftrightarrow\displaystyle\int_0^1f(t)\mathrm{\,d}t=3\Leftrightarrow\displaystyle\int_1^0f(t)\mathrm{\,d}t=-3.$\\
+		Và $\displaystyle\int_0^5f(z)\text{d}z=9\Leftrightarrow\displaystyle\int_0^5f(t)\mathrm{\,d}t=9.$\\
+		Suy ra $\displaystyle\int_1^0f(t)\mathrm{\,d}t+\displaystyle\int_0^5f(t)\mathrm{\,d}t=6\Leftrightarrow\displaystyle\int_1^5f(t)\mathrm{\,d}t=6.$\\
+		Vậy $I=\displaystyle\int_1^3f(t)\mathrm{\,d}t+\displaystyle\int_3^5f(t)\mathrm{\,d}t=\displaystyle\int_1^5f(t)\mathrm{\,d}t=6.$}
+\end{ex}
+
+\begin{ex}
+	Thử nghiệm tạo bảng đáp án \SA{-4,5}
+\end{ex}
+\Closesolutionfile{ans}
+\begin{frame}
+	\begin{itemize}
+		\item Có thể mở 1 lần lệnh lưu đáp án để gọi đáp án 1 lượt:\\ \centerline{\color{magenta}$\backslash$Opensolutionfile{ans}[đặt tên file] \ldots $\backslash$Closesolutionfile{ans}}
+		\item Lệnh đã dùng để gọi đáp án dưới này là:\\ \centerline{\color{magenta}$\backslash$inputansbox\{9,3\}\{ans/ansbeamer\}}
+		\begin{itemize}
+			\item Số 9 là để lấy $\dfrac{1}{9}$ chiều rộng trang làm chiều rộng đáp án A.B.C.D
+			\item Số 3 là để lấy $\dfrac{1}{3}$ chiều rộng trang làm chiều rộng cho đáp án câu Đ/S và câu trả lời ngắn.
+		\end{itemize}
+	\end{itemize}
+	\inputansbox{9,3}{ans/ansbeamer}
+\end{frame}
+\end{document}
